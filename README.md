@@ -102,19 +102,6 @@ If you use ASLAD-190K, please cite:
 }
 ```
 
-You may also cite the dataset itself:
-
-```bibtex
-@dataset{boulesnane2024aslad,
-  title     = {ASLAD-190K: Arabic Sign Language Alphabet Dataset consisting of 190,000 Images},
-  author    = {Boulesnane, Abdennour and Bellil, Lyna and Ghiri, Maissoun Ghouzlen},
-  publisher = {Mendeley Data},
-  version   = {2},
-  year      = {2024},
-  doi       = {10.17632/2fgpn5dwgc.2}
-}
-```
-
 ## 🔗 Related Work by the Authors
 
 - Bellil, L., Ghiri, M.G. & Boulesnane, A. Empowering Deaf Community in Healthcare Communication: 1D-CNN-Based Algerian Sign Language Recognition System. *6th International Conference on Pattern Analysis and Intelligent Systems (PAIS)*, El Oued, Algeria, 2024, pp. 1–7. https://doi.org/10.1109/PAIS62114.2024.10541233
