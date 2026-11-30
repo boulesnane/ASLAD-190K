@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤟 ASLAD-190K
+# ASLAD-190K
 
 ### Arabic Sign Language Alphabet Dataset — 190,000 Images
 
@@ -59,6 +59,7 @@ These descriptors come as a CSV file for a **balanced subset of 96,000 images (3
 | Source | Link |
 |---|---|
 | **Mendeley Data** | https://doi.org/10.17632/2fgpn5dwgc.2 |
+| **Kaggle** | https://www.kaggle.com/datasets/boulesnane/aslad-190k-arabic-sign-language-alphabet-dataset |
 | **Hugging Face** | https://huggingface.co/datasets/aboulesnane/ASLAD-190K |
 | **Data descriptor (preprint)** | https://osf.io/preprints/osf/n236q_v2 |
 
@@ -81,18 +82,46 @@ Full details: [Boulesnane et al., *Neural Computing and Applications*, 2025](htt
 
 If you use ASLAD-190K, please cite:
 
-> Boulesnane, A., Bellil, L. & Ghiri, M.G. A hybrid CNN-random forest model with landmark angles for real-time Arabic sign language recognition. *Neural Comput & Applic* **37**, 2641–2662 (2025). https://doi.org/10.1007/s00521-024-10729-7
+> Boulesnane, A., Bellil, L. & Ghiri, M.G. A hybrid CNN-random forest model with landmark angles for real-time Arabic sign language recognition. *Neural Comput & Applic* **37**(4), 2641–2662 (2025). https://doi.org/10.1007/s00521-024-10729-7
+
+**BibTeX**
 
 ```bibtex
-@article{boulesnane2025hybrid,
-  title   = {A hybrid CNN-random forest model with landmark angles for real-time Arabic sign language recognition},
+@article{Boulesnane2025,
   author  = {Boulesnane, Abdennour and Bellil, Lyna and Ghiri, Maissoun Ghouzlen},
+  title   = {A hybrid CNN-random forest model with landmark angles for real-time Arabic sign language recognition},
   journal = {Neural Computing and Applications},
   volume  = {37},
+  number  = {4},
   pages   = {2641--2662},
   year    = {2025},
-  doi     = {10.1007/s00521-024-10729-7}
+  month   = feb,
+  issn    = {1433-3058},
+  doi     = {10.1007/s00521-024-10729-7},
+  url     = {https://doi.org/10.1007/s00521-024-10729-7}
 }
+```
+
+**RIS** (for Zotero, Mendeley, EndNote)
+
+```
+TY  - JOUR
+AU  - Boulesnane, Abdennour
+AU  - Bellil, Lyna
+AU  - Ghiri, Maissoun Ghouzlen
+PY  - 2025
+DA  - 2025/02/01
+TI  - A hybrid CNN-random forest model with landmark angles for real-time Arabic sign language recognition
+JO  - Neural Computing and Applications
+SP  - 2641
+EP  - 2662
+VL  - 37
+IS  - 4
+SN  - 1433-3058
+UR  - https://doi.org/10.1007/s00521-024-10729-7
+DO  - 10.1007/s00521-024-10729-7
+ID  - Boulesnane2025
+ER  -
 ```
 
 You may also cite the dataset itself:

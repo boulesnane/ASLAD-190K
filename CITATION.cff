@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use the ASLAD-190K dataset, please cite the paper below."
+title: "ASLAD-190K: Arabic Sign Language Alphabet Dataset consisting of 190,000 Images"
+type: dataset
+authors:
+  - family-names: Boulesnane
+    given-names: Abdennour
+    affiliation: "University of Constantine 3 – Salah Boubnider"
+  - family-names: Bellil
+    given-names: Lyna
+  - family-names: Ghiri
+    given-names: Maissoun Ghouzlen
+doi: 10.17632/2fgpn5dwgc.2
+license: CC-BY-4.0
+url: "https://huggingface.co/datasets/aboulesnane/ASLAD-190K"
+keywords:
+  - Arabic sign language
+  - sign language recognition
+  - dataset
+  - computer vision
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Boulesnane
+      given-names: Abdennour
+    - family-names: Bellil
+      given-names: Lyna
+    - family-names: Ghiri
+      given-names: Maissoun Ghouzlen
+  title: "A hybrid CNN-random forest model with landmark angles for real-time Arabic sign language recognition"
+  journal: "Neural Computing and Applications"
+  volume: 37
+  issue: 4
+  issn: "1433-3058"
+  month: 2
+  start: 2641
+  end: 2662
+  year: 2025
+  doi: 10.1007/s00521-024-10729-7
