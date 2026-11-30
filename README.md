@@ -102,28 +102,6 @@ If you use ASLAD-190K, please cite:
 }
 ```
 
-**RIS** (for Zotero, Mendeley, EndNote)
-
-```
-TY  - JOUR
-AU  - Boulesnane, Abdennour
-AU  - Bellil, Lyna
-AU  - Ghiri, Maissoun Ghouzlen
-PY  - 2025
-DA  - 2025/02/01
-TI  - A hybrid CNN-random forest model with landmark angles for real-time Arabic sign language recognition
-JO  - Neural Computing and Applications
-SP  - 2641
-EP  - 2662
-VL  - 37
-IS  - 4
-SN  - 1433-3058
-UR  - https://doi.org/10.1007/s00521-024-10729-7
-DO  - 10.1007/s00521-024-10729-7
-ID  - Boulesnane2025
-ER  -
-```
-
 You may also cite the dataset itself:
 
 ```bibtex
